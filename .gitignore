@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Svelte / Node
+node_modules/
+dist/
+.svelte-kit/
+.vite/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Svelte / Frontend node modules
+node_modules/
+.svelte-kit/
+dist/
+
+# Antigravity 2.0 agent artifacts
+.agent/
+.ag2/
+.antigravity/
+
+# SQLite databases
+*.db

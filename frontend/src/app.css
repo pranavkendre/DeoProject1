@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  
+  /* Light Theme Palette */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  
+  /* Bright Orange & Yellow Accent Theme */
+  --accent: #f97316; /* Vibrant Orange */
+  --accent-hover: #ea580c; /* Deep Orange */
+  --accent-glow: rgba(249, 115, 22, 0.08);
+  
+  --border-color: #e2e8f0;
+  --border-hover: #cbd5e1;
+  
+  --text-primary: #0f172a; /* Deep Slate */
+  --text-secondary: #475569; /* Slate Gray */
+  --text-muted: #94a3b8; /* Muted Gray */
+  
+  --panel-bg: #ffffff;
+  --panel-border: #e2e8f0;
+  --panel-shadow: rgba(148, 163, 184, 0.08) 0px 20px 40px -10px, rgba(148, 163, 184, 0.04) 0px 10px 20px -5px;
+  
+  /* Feasibility Status Colors */
+  --fit-strong: #10b981; /* Success Green */
+  --fit-strong-glow: rgba(16, 185, 129, 0.08);
+  --fit-conditional: #f97316; /* Orange */
+  --fit-conditional-glow: rgba(249, 115, 22, 0.08);
+  --fit-weak: #ef4444; /* Red */
+  --fit-weak-glow: rgba(239, 68, 68, 0.08);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+#app {
+  width: 100%;
+  max-width: 1100px;
+  padding: 3rem 1.5rem;
+  box-sizing: border-box;
+  z-index: 10;
+}
+
+/* Sharp, Minimalist Panel Design (No blurs) */
+.glass-panel {
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 16px;
+  box-shadow: var(--panel-shadow);
+  padding: 3.5rem;
+  animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  margin: 0;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-sans);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  background: none;
+}
+
+input, select {
+  font-family: var(--font-sans);
+  background: none;
+  border: none;
+}
